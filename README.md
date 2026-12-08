@@ -24,6 +24,7 @@ I develop enterprise software at **TW Sistemas** using PowerBuilder, PowerScript
 
 ![PowerBuilder](https://img.shields.io/badge/PowerBuilder-254E9E?style=flat-square)
 ![PowerScript](https://img.shields.io/badge/PowerScript-334155?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
 
 ## AI & Automation
 
